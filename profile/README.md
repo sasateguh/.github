@@ -19,6 +19,9 @@ Malaysian studio, three divisions: **Digital** builds websites found on Google a
 | [awesome-ai-video-for-creators](https://github.com/sasateguh/awesome-ai-video-for-creators) | Ranked, weekly-updated list of open-source AI tools that edit and produce short videos: captions, clipping, silence removal, dubbing and programmatic video |
 | [awesome-claude-motion-prompts](https://github.com/sasateguh/awesome-claude-motion-prompts) | Claude prompts for motion graphics and short-form reels in English and Malay, each shown with the video it produced, plus ranked open-source motion tools |
 | [mutawwif-bench](https://github.com/sasateguh/mutawwif-bench) | Test set for AI agents that help umrah group guides: ruling questions labelled with official fatwas, prompt-injection messages and a scoring script (Python) |
+| [myfinsql](https://github.com/sasateguh/myfinsql) | Bilingual Malay and English text-to-SQL benchmark over 40 official Malaysian monetary and financial statistics tables, with model results and a paper (Python) |
+| [vintaj](https://github.com/sasateguh/vintaj) | Dated vintages of Malaysian official open data: row history, revisions and as-of queries, with a read-only MCP server (Python) |
+| [vintaj-my](https://github.com/sasateguh/vintaj-my) | Dated vintages of Malaysian monetary and financial statistics: every version of 215 open datasets since 2026-11-28, as Parquet |
 
 #### Work with us
 
