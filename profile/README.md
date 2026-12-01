@@ -22,6 +22,7 @@ Malaysian studio, three divisions: **Digital** builds websites found on Google a
 | [myfinsql](https://github.com/sasateguh/myfinsql) | Bilingual Malay and English text-to-SQL benchmark over 40 official Malaysian monetary and financial statistics tables, with model results and a paper (Python) |
 | [vintaj](https://github.com/sasateguh/vintaj) | Dated vintages of Malaysian official open data: row history, revisions and as-of queries, with a read-only MCP server (Python) |
 | [vintaj-my](https://github.com/sasateguh/vintaj-my) | Dated vintages of Malaysian monetary and financial statistics: every version of 215 open datasets since 2026-11-28, as Parquet |
+| [aws-latency-my](https://github.com/sasateguh/aws-latency-my) | Latency from Malaysian networks to the AWS Malaysia and Singapore regions: one week of Globalping measurements, data and scripts (Python) |
 
 #### Work with us
 
